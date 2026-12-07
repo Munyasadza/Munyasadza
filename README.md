@@ -1,4 +1,5 @@
 Hi, I'm Munya! 👋
+
 Data Scientist | Data Analyst | Business Intelligence Enthusiast
 
 I am a data-driven professional with a background in Data Analytics and a growing focus on Data Science, Machine Learning, and Artificial Intelligence. I am passionate about transforming raw data into meaningful insights that support strategic decision-making, solve complex problems, and create business value.
